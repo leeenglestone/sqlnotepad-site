@@ -7,10 +7,11 @@
 <meta name="description" content="Write SQL, connect to multiple databases, and explore the results in one Windows desktop workspace.">
 <link rel="canonical" href="https://sqlnotepad.com/">
 <link rel="icon" href="assets/sql-notepad.ico">
-<link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="style.css?v=app-theme-1">
+<script src="site-theme.js?v=1"></script>
 </head>
 <body>
-<header class="wrap top"><a class="brand" href="./"><img src="assets/sql-notepad.ico" alt="" width="36" height="36">SQL Notepad</a><nav aria-label="Main navigation"><a href="#features">Features</a><a href="https://devnotepads.com/">DevNotepads</a></nav></header>
+<header class="wrap top"><a class="brand" href="./"><img src="assets/sql-notepad.ico" alt="" width="36" height="36">SQL Notepad</a><nav aria-label="Main navigation"><a href="#features">Features</a><a href="https://devnotepads.com/">DevNotepads</a><label class="site-theme" hidden>Theme <select aria-label="Colour theme"><option value="system">System</option><option value="light">Light</option><option value="dark">Dark</option></select></label></nav></header>
 <main>
 <section class="hero">
 <div class="wrap">
@@ -19,11 +20,11 @@
 <p class="intro">Connect to different databases in separate tabs, keep useful queries close, and see exactly what your SQL returns.</p>
 <p class="actions"><a class="button" href="https://apps.microsoft.com/detail/9N40TCJ8G82J">Microsoft Store listing</a><a class="subtle" href="#features">Explore features</a></p>
 <ul class="engines" aria-label="Supported databases"><li>SQL Server</li><li>Azure SQL</li><li>MySQL</li><li>PostgreSQL</li><li>SQLite</li></ul>
-<figure class="screenshot"><img src="assets/workspace.png" width="1920" height="1080" alt="SQL Notepad with separate database tabs, a SQL editor, and query results in a grid"></figure>
+<figure class="screenshot"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/workspace.png"><img src="assets/workspace-light.webp" width="1920" height="1080" alt="SQL Notepad with a query editor and query results" data-dark-src></picture></figure>
 </div>
 </section>
 <section class="wrap features" id="features">
-<div class="split"><div><p class="eyebrow">From query to result</p><h2>See how your tables fit together.</h2><p>Open the join visualiser to see the tables, aliases and join conditions in your query. Select a join to highlight its SQL in the editor.</p></div><img class="detail" src="assets/joins.png" width="1920" height="1080" loading="lazy" alt="A visual diagram of tables and their join conditions in SQL Notepad"></div>
+<div class="split"><div><p class="eyebrow">From query to result</p><h2>See how your tables fit together.</h2><p>Open the join visualiser to see the tables, aliases and join conditions in your query. Select a join to highlight its SQL in the editor.</p></div><img data-only-theme="light" class="detail" src="assets/joins.png" width="1920" height="1080" loading="lazy" alt="A visual diagram of tables and their join conditions in SQL Notepad"></div>
 <div class="cards">
 <article><h3>Separate connections</h3><p>Each tab has its own connection, query and results. Give tabs distinct colours and move between databases without disconnecting.</p></article>
 <article><h3>Keep useful SQL</h3><p>Pin queries you want to run again. Search local history and reopen an earlier statement when you need it.</p></article>
